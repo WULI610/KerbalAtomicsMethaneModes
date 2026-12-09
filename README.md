@@ -1,0 +1,2 @@
+# KerbalAtomicsMethaneModes
+给坎巴拉太空计划的KerbalAtomics模组中的核发动机增加了甲烷工质模式切换
